@@ -2,24 +2,28 @@
 
 HPC and AI Infrastructure Implementation Engineer
 
-I build and bring up GPU clusters for HPC and AI workloads. Most of my work is on enterprise Linux (RHEL, Rocky Linux, Ubuntu), NVIDIA A100 and H100 nodes, and the pieces around them: Slurm scheduling, Ansible provisioning, InfiniBand/RDMA networking, and Prometheus, Grafana, and DCGM monitoring. I also write CUDA C++ and Python when I need to test, benchmark, or automate something myself.
+I build and bring up GPU clusters for HPC and AI workloads, working with Slurm, Ansible, InfiniBand/RDMA, and Prometheus, Grafana and DCGM monitoring. On the side I make practical tools, labs and guides for learning and running HPC, GPU cluster and self-hosted AI infrastructure.
 
-## Selected Repositories
+## Free HPC & AI Infra Starters
 
-- [cuda-hpc-kernels](https://github.com/mshew001/cuda-hpc-kernels)
-  CUDA C++17 SGEMM, warp-shuffle reduction, and memory bandwidth benchmarks.
+Each of these repos is free and MIT licensed. The full kits on Gumroad go further, and you can look through the free versions before you buy anything.
 
-- [hpc-gpu-cluster-validation](https://github.com/mshew001/hpc-gpu-cluster-validation)
-  Ansible, Bash, and Python acceptance checks for Slurm, DCGM, InfiniBand, and NCCL.
+| Free starter repo | What it is | Full kit |
+|---|---|---|
+| [slurm-docker-practice-lab](https://github.com/mshew001/slurm-docker-practice-lab) | 3-node Slurm 24.11 cluster in Docker Compose, with 3 starter exercises | [Slurm Practice Lab + New HPC Admin Kit ($29)](https://mshew001.gumroad.com/l/jlxkrp) |
+| [hpc-ai-infra-interview-prep](https://github.com/mshew001/hpc-ai-infra-interview-prep) | 25 HPC, Slurm, GPU, NCCL and InfiniBand interview questions with full answers | [HPC & AI Infrastructure Interview Prep Pack ($19)](https://mshew001.gumroad.com/l/edzncd) |
+| [gpu-cluster-health-check](https://github.com/mshew001/gpu-cluster-health-check) | GPU node quick check script, top-10 NVIDIA Xid cheat sheet, starter Prometheus alerts | [GPU Cluster Validation & Monitoring Kit ($39)](https://mshew001.gumroad.com/l/zrgktq) |
+| [private-ai-server-starter](https://github.com/mshew001/private-ai-server-starter) | Self-hosted Ollama + Open WebUI starter, GPU preflight script, VRAM cheat sheet | [Private Team AI Server Kit ($49)](https://mshew001.gumroad.com/l/xacyns) |
 
-- [gpu-dcgm-monitoring-stack](https://github.com/mshew001/gpu-dcgm-monitoring-stack)
-  Prometheus, Grafana, and NVIDIA DCGM exporter monitoring stack with GPU alert rules.
+Want all four? The [Complete HPC, GPU & Private AI Infrastructure Bundle (4 Kits)](https://mshew001.gumroad.com/l/vilpea) is $89, compared with $136 if you buy them separately.
 
-- [webgpu-nbody-sim](https://github.com/mshew001/webgpu-nbody-sim)
-  WebGPU/WGSL compute shader N-body particle simulation.
+## Other Projects
 
-- [slurm-gpu-job-profiler](https://github.com/mshew001/slurm-gpu-job-profiler)
-  Python CLI for analyzing Slurm GPU job efficiency and idle allocations.
+- [cuda-hpc-kernels](https://github.com/mshew001/cuda-hpc-kernels): CUDA C++17 SGEMM, warp-shuffle reduction, and memory bandwidth benchmarks.
+- [hpc-gpu-cluster-validation](https://github.com/mshew001/hpc-gpu-cluster-validation): Ansible, Bash, and Python acceptance checks for Slurm, DCGM, InfiniBand, and NCCL.
+- [gpu-dcgm-monitoring-stack](https://github.com/mshew001/gpu-dcgm-monitoring-stack): Prometheus, Grafana, and NVIDIA DCGM exporter monitoring stack with GPU alert rules.
+- [webgpu-nbody-sim](https://github.com/mshew001/webgpu-nbody-sim): WebGPU/WGSL compute shader N-body particle simulation.
+- [slurm-gpu-job-profiler](https://github.com/mshew001/slurm-gpu-job-profiler): Python CLI for analyzing Slurm GPU job efficiency and idle allocations.
 
 ## Core Stack
 
