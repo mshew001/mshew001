@@ -17,6 +17,8 @@ Each of these repos is free and MIT licensed. The full kits on Gumroad go furthe
 
 Want all four? The [Complete HPC, GPU & Private AI Infrastructure Bundle (4 Kits)](https://mshew001.gumroad.com/l/vilpea) is $89, compared with $136 if you buy them separately.
 
+Want all four starters in one offline PDF handbook plus scripts? Grab the [HPC, GPU & AI Infra Quick-Reference Starter Pack ($0)](https://mshew001.gumroad.com/l/hpc-gpu-starter-pack).
+
 ## Other Projects
 
 - [cuda-hpc-kernels](https://github.com/mshew001/cuda-hpc-kernels): CUDA C++17 SGEMM, warp-shuffle reduction, and memory bandwidth benchmarks.
