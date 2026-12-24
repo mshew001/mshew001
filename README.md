@@ -14,6 +14,7 @@ Each of these repos is free and MIT licensed. The full kits on Gumroad go furthe
 | [hpc-ai-infra-interview-prep](https://github.com/mshew001/hpc-ai-infra-interview-prep) | 25 HPC, Slurm, GPU, NCCL and InfiniBand interview questions with full answers | [HPC & AI Infrastructure Interview Prep Pack ($19)](https://mshew001.gumroad.com/l/edzncd) |
 | [gpu-cluster-health-check](https://github.com/mshew001/gpu-cluster-health-check) | GPU node quick check script, top-10 NVIDIA Xid cheat sheet, starter Prometheus alerts | [GPU Cluster Validation & Monitoring Kit ($39)](https://mshew001.gumroad.com/l/zrgktq) |
 | [private-ai-server-starter](https://github.com/mshew001/private-ai-server-starter) | Self-hosted Ollama + Open WebUI starter, GPU preflight script, VRAM cheat sheet | [Private Team AI Server Kit ($49)](https://mshew001.gumroad.com/l/xacyns) |
+| [k8s-gpu-cluster-starter](https://github.com/mshew001/k8s-gpu-cluster-starter) | Kubernetes GPU preflight script, manifest checker, GPU smoke test Job and starter vLLM deployment | [Kubernetes GPU Cluster & Inference Ops Kit ($49)](https://mshew001.gumroad.com/l/k8s-gpu-ops-kit) |
 
 Want all four? The [Complete HPC, GPU & Private AI Infrastructure Bundle (4 Kits)](https://mshew001.gumroad.com/l/vilpea) is $89, compared with $136 if you buy them separately.
 
